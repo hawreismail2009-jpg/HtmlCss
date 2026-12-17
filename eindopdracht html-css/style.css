@@ -1,0 +1,160 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #f0f0f0;
+color: #333;
+}
+header {
+background-color: #1e293b;
+text-align: center;
+padding-top: 15px;
+}
+.logo {
+color: white;
+font-size: 24px;
+font-weight: bold;
+margin-bottom: 10px;
+}
+nav {
+background-color: #0f172a;
+padding: 12px;
+text-align: center;
+}
+nav a {
+color: white;
+text-decoration: none;
+margin: 0 15px;
+font-size: 16px;
+}
+nav a:hover {
+text-decoration: underline;
+}
+.balk {
+background-color: #0d9488;
+height: 15px;
+}
+main {
+max-width: 900px;
+margin: 0 auto;
+padding: 30px 20px;
+}
+.home {
+display: grid;
+grid-template-columns: 1fr 1fr;
+grid-template-areas:
+"hero hero"
+"about skills"
+"projects projects";
+gap: 20px;
+}
+.hero {
+grid-area: hero;
+background-color: #1e293b;
+color: white;
+padding: 30px;
+}
+.about, .skills, .projects {
+background-color: white;
+padding: 20px;
+}
+.about { grid-area: about; }
+.skills { grid-area: skills; }
+.projects { grid-area: projects; }
+
+.projecten-rij {
+display: flex;
+gap: 15px;
+ margin-top: 15px;
+}
+.projecten-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 20px;
+}
+.kaart {
+background-color: #e5e5e5;
+padding: 10px;
+}
+.kaart img {
+width: 100%;
+height: 220px;
+object-fit: contain;
+background: #ddd;
+}
+.galerij {
+display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+gap: 12px;
+}
+.galerij img {
+width: 100%;
+height: 180px;
+object-fit: cover;
+}
+.contact-box {
+background-color: white;
+padding: 20px;
+max-width: 500px;
+}
+.form-groep {
+margin-bottom: 15px;
+}
+.form-groep label {
+display: block;
+margin-bottom: 5px;
+}
+.form-groep input,
+.form-groep select,
+.form-groep textarea {
+width: 100%;
+padding: 8px;
+border: 1px solid #ccc;
+box-sizing: border-box;
+}
+button {
+background-color: #0d9488;
+color: white;
+border: none;
+padding: 10px 20px;
+cursor: pointer;
+}
+button:hover {
+  background-color: #0f766e;
+}
+footer {
+background-color: #1e293b;
+color: white;
+padding: 25px 40px;
+text-align: center;
+}
+.footer-links {
+display: inline-block;
+text-align: left;
+margin: 0 30px;
+vertical-align: top;
+}
+footer a {
+color: #94a3b8;
+text-decoration: none;
+margin: 0 8px;
+}
+
+@media (max-width: 700px) {
+  .home {
+  grid-template-columns: 1fr;
+  grid-template-areas:
+  "hero"
+  "about"
+  "skills"
+  "projects";
+  }
+  .projecten-rij {
+    flex-direction: column;
+  }
+  .projecten-grid {
+    grid-template-columns: 1fr;
+  }
+  .galerij {
+    grid-template-columns: 1fr 1fr;
+  }
+}
